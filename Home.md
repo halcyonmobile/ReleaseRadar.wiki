@@ -10,3 +10,4 @@ Other frameworks like Siren check for available updates, ReleaseRadar checks for
 
 * [[How it works|How-it-works]]
 * [[Supported datas sources|Supported-data-sources]]
+* [[Usage|Usage]]
