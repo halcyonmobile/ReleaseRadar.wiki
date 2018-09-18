@@ -9,4 +9,4 @@ Other frameworks like Siren check for available updates, ReleaseRadar checks for
 # Content
 
 * [[How it works|How-it-works]]
-* [[Supported Datasources|Supported-datasources]]
+* [[Supported datas ources|Supported-datas-ources]]
